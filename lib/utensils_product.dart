@@ -201,7 +201,6 @@ class _UtensilsProductState extends State<UtensilsProduct> {
                         ),
 
                         SizedBox(height: 50),
-                      
                       ],
                     ),
                   ),
@@ -218,7 +217,7 @@ class _UtensilsProductState extends State<UtensilsProduct> {
                       iconcolor: isFavourite
                           ? Color(0xffB3BFCB)
                           : Color(0xffF4739E),
-                      price: "\$6.69",
+                      price: "\$12",
                     ),
                   ),
                 ],
